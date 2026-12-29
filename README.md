@@ -28,4 +28,4 @@ I compete in machine learning competitions and build tools and websites for loca
 
 ## 使っている技術
 
-Python · PyTorch · LightGBM · TypeScript · Next.js · Supabase · discord.py · GitHub Actions · HTML / CSS / JavaScript
+Python · PyTorch · LightGBM · discord.py · Google Sheets API · GitHub Actions · HTML / CSS / JavaScript
