@@ -22,7 +22,7 @@ I compete in machine learning competitions and build tools and websites for loca
 |---|---|---|
 | [trafficflowbench-2026](https://github.com/tellurium587465/trafficflowbench-2026) | 上記コンペの解法。再現スクリプトと検証用の監査コードつき | Python, PyTorch, LightGBM |
 | [yeg-tourney-bot](https://github.com/tellurium587465/yeg-tourney-bot) | 大会のエントリー受付から対戦表・結果公開までを Discord 上で自動化 | Python, discord.py, Google Sheets API, GitHub Pages |
-| [esports-yokosuka](https://github.com/tellurium587465/esports-yokosuka) | 横須賀の eスポーツ推進団体 YeG の公式サイトと Discord ボット | HTML/CSS/JS, Python, GitHub Actions |
+| [esports-yokosuka](https://github.com/tellurium587465/esports-yokosuka) | 横須賀の eスポーツ推進団体 YeG の Web サイトと Discord ボット | HTML/CSS/JS, Python, GitHub Actions |
 | [typing_research](https://github.com/tellurium587465/typing_research) | カメラ・マイク・キー入力を同期し、どの指でどのキーを打ったかを計測・分析 | Python, MediaPipe, OpenCV, librosa |
 | [sushida-bot](https://github.com/tellurium587465/sushida-bot) | タイピングゲームのスコア画像を Claude の画像認識で読み取り、ランキングを自動更新 | Python, Claude API, Google Sheets API |
 
